@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  @apply bg-laju-cream text-laju-ink font-body antialiased;
+  font-feature-settings: "ss01";
+  overflow-x: hidden;
+  width: 100%;
+}
+
+::selection {
+  background-color: #b7727c;
+  color: #fff;
+}
+
+/* thin, elegant scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1eded;
+}
+::-webkit-scrollbar-thumb {
+  background: #d9b3b8;
+  border-radius: 999px;
+  border: 2px solid #f1eded;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b7727c;
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-display uppercase tracking-widest2 text-[11px] text-laju-rose-deep/80 font-medium;
+  }
+
+  .section-pad {
+    @apply px-6 md:px-12 lg:px-20 xl:px-28;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-laju-ink px-8 py-4 font-display text-sm font-medium tracking-wide text-white transition-all duration-500 hover:bg-laju-rose-deep hover:shadow-glow;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-laju-ink/20 bg-transparent px-8 py-4 font-display text-sm font-medium tracking-wide text-laju-ink transition-all duration-500 hover:border-laju-rose hover:bg-laju-rose/5;
+  }
+
+  .card-surface {
+    @apply rounded-[28px] bg-white/70 backdrop-blur-sm shadow-soft;
+  }
+}
+
+.font-serif-accent {
+  font-family: "Outfit", serif;
+  font-style: italic;
+}

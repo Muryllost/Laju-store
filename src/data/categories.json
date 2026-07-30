@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Casual",
+    "descricao": "Pra viver o dia com leveza",
+    "imagem": "https://picsum.photos/seed/laju-estilo-casual/800/1000"
+  },
+  {
+    "nome": "Elegante",
+    "descricao": "Sofisticação em cada detalhe",
+    "imagem": "https://picsum.photos/seed/laju-estilo-elegante/800/1000"
+  },
+  {
+    "nome": "Festa",
+    "descricao": "Para brilhar nas noites especiais",
+    "imagem": "https://picsum.photos/seed/laju-estilo-festa/800/1000"
+  },
+  {
+    "nome": "Inverno",
+    "descricao": "Aconchego com muito estilo",
+    "imagem": "https://picsum.photos/seed/laju-estilo-inverno/800/1000"
+  },
+  {
+    "nome": "Básicos",
+    "descricao": "Peças-chave para o guarda-roupa",
+    "imagem": "https://picsum.photos/seed/laju-estilo-basicos/800/1000"
+  },
+  {
+    "nome": "Trabalho",
+    "descricao": "Autoridade e elegância no escritório",
+    "imagem": "https://picsum.photos/seed/laju-estilo-trabalho/800/1000"
+  }
+]
